@@ -5,7 +5,7 @@ from openpyxl.utils import get_column_letter
 from openpyxl.styles import colors,fonts,borders,PatternFill,Alignment,Side,Border,NumberFormatDescriptor
 from datetime import datetime
 
-wb = load_workbook('C:\\python projects\\invoice_generator\\input file\\item_list.xlsx')
+wb = load_workbook('invoice_generator\\input file\\item_list.xlsx')
 ws = wb.active
 
 # Inserting 2 rows 
@@ -105,5 +105,5 @@ for row in range(start_row-2,ws.max_row+1):
 
 # making output path
 
-os.makedirs("C:\\python projects\\invoice_generator\\output_folder",exist_ok=True)
-wb.save('C:\\python projects\\invoice_generator\\output_folder\\final_report.xlsx')
+os.makedirs("invoice_generator\\output_folder",exist_ok=True)
+wb.save('invoice_generator\\output_folder\\final_report.xlsx')
